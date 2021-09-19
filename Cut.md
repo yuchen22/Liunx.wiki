@@ -1,6 +1,6 @@
 
 * cut: illegal option -- h
-* usage: 
+usage: 
 * cut -b list [-n] [file ...]
 * cut -c list [file ...]
 * cut -f list [-s] [-d delim] [file ...]
